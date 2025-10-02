@@ -1,0 +1,33 @@
+spring:
+  application:
+    name: talvmenni
+  
+  threads:
+    virtual:
+      enabled: true
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics
+  endpoint:
+    health:
+      show-details: always
+
+logging:
+  level:
+    root: INFO
+    org.forritan.talvmenni: DEBUG
+    org.springframework.modulith: DEBUG
+
+# Chess Engine Configuration
+talvmenni:
+  engine:
+    ply: 6
+    quiescent-max-depth: 6
+    null-move-reduction: 2
+    max-transposition-entries: 500000
+    max-theory-book-entries: 140000
+    max-history-heuristic-entries: 500000
+    minimum-move-delay: 0

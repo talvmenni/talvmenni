@@ -2,7 +2,7 @@
  * talvmenni - A distributed chess-engine implemented in Java(TM)
  * and against Sun Microsystems Jini/JavaSpaces(TM).
  *  
- * Copyright (C) 2004-2006 Eyðun Lamhauge and Eyðun Nielsen
+ * Copyright (C) 2004-2006 Eyï¿½un Lamhauge and Eyï¿½un Nielsen
  * 
  * Licensed under the Apache License, Version 2.0 (the "License");
  * you may not use this file except in compliance with the License.
@@ -61,12 +61,12 @@ public class TalvMenni {
     * Default PLY = 4 Minimum for being able to detect that we are getting
     * checkmated...
     */
-   public static int                 PLY                           = 4;
+   public static int                 PLY                           = 6;
 
    /**
-    * Default QUIESCENT_MAX_DEPTH = 16 - ply seems like a resonable value ;-)
+    * Default QUIESCENT_MAX_DEPTH = 16 - ply seems like a reasonable value ;-)
     */
-   public static int                 QUIESCENT_MAX_DEPTH           = 8 - PLY;
+   public static int                 QUIESCENT_MAX_DEPTH           = 12 - PLY;
 
    /**
     * Default reduction of depth in NullMove search: NULL_MOVE_REDUCTION = 2
@@ -79,7 +79,7 @@ public class TalvMenni {
     * MAX_TRANSPOSITION_ENTRIES is reached the eldest entry will be removed
     * before a new entry is added.
     */
-   public static int                 MAX_TRANSPOSITION_ENTRIES     = 50000;
+   public static int                 MAX_TRANSPOSITION_ENTRIES     = 500000;
 
    /**
     * Default MAX_THEORY_BOOK_ENTRIES - Maximum number of entries in each
