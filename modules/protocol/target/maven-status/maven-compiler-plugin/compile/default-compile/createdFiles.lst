@@ -1,8 +1,0 @@
-org/talvmenni/ui/DebugWindow.class
-org/talvmenni/ui/XboardProtocol.class
-org/talvmenni/ui/ConsoleProtocol.class
-org/talvmenni/ui/UciProtocol.class
-org/talvmenni/ui/UiProtocol.class
-org/talvmenni/ui/DebugWindow$1.class
-org/talvmenni/protocol/package-info.class
-org/talvmenni/ui/UiProtocolBase.class
