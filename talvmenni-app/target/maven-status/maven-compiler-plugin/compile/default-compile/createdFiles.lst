@@ -1,1 +1,12 @@
-org/forritan/talvmenni/TalvmenniApplication.class
+org/talvmenni/ChessEngine$ProtocolImpl.class
+org/talvmenni/ChessEngine$ProtocolHandler.class
+org/talvmenni/ChessEngine$Protocol.class
+org/talvmenni/TalvmenniApplication.class
+org/talvmenni/TalvMenni$ChoosenStrategy.class
+org/talvmenni/ChessEngine$InStreamHandler.class
+org/talvmenni/ChessEngine$ProtocolImpl$1.class
+org/talvmenni/TalvMenni.class
+org/talvmenni/ChessEngine.class
+org/talvmenni/TalvMenni$1.class
+org/talvmenni/TalvMenni$2.class
+org/talvmenni/ChessEngine$OutStreamHandler.class

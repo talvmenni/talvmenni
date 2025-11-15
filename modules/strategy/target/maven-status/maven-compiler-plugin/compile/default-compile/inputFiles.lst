@@ -1,1 +1,15 @@
-/Users/eydunnielsen/code/github.com/talvmenni/talvmenni/modules/strategy/src/main/java/org/forritan/talvmenni/strategy/package-info.java
+/Users/eydunnielsen/code/github.com/talvmenni/talvmenni/modules/strategy/src/main/java/org/talvmenni/strategy/AbstractStrategy.java
+/Users/eydunnielsen/code/github.com/talvmenni/talvmenni/modules/strategy/src/main/java/org/talvmenni/strategy/AlphaBetaStrategy.java
+/Users/eydunnielsen/code/github.com/talvmenni/talvmenni/modules/strategy/src/main/java/org/talvmenni/strategy/AlphaBetaWithTranspositionTableStrategy.java
+/Users/eydunnielsen/code/github.com/talvmenni/talvmenni/modules/strategy/src/main/java/org/talvmenni/strategy/IterativeDeepeningAlphaBetaStrategy.java
+/Users/eydunnielsen/code/github.com/talvmenni/talvmenni/modules/strategy/src/main/java/org/talvmenni/strategy/IterativeDeepeningAlphaBetaWithQuiescentAndNullMoveAndTranspositionTableStrategy.java
+/Users/eydunnielsen/code/github.com/talvmenni/talvmenni/modules/strategy/src/main/java/org/talvmenni/strategy/IterativeDeepeningAlphaBetaWithQuiescentAndTranspositionTableStrategy.java
+/Users/eydunnielsen/code/github.com/talvmenni/talvmenni/modules/strategy/src/main/java/org/talvmenni/strategy/IterativeDeepeningAlphaBetaWithTranspositionTableStrategy.java
+/Users/eydunnielsen/code/github.com/talvmenni/talvmenni/modules/strategy/src/main/java/org/talvmenni/strategy/IterativeDeepeningMTDfWithTranspositionTableStrategy.java
+/Users/eydunnielsen/code/github.com/talvmenni/talvmenni/modules/strategy/src/main/java/org/talvmenni/strategy/MTDfStrategyWithTranspositionTable.java
+/Users/eydunnielsen/code/github.com/talvmenni/talvmenni/modules/strategy/src/main/java/org/talvmenni/strategy/NegaMaxStrategy.java
+/Users/eydunnielsen/code/github.com/talvmenni/talvmenni/modules/strategy/src/main/java/org/talvmenni/strategy/RandomMoveStrategy.java
+/Users/eydunnielsen/code/github.com/talvmenni/talvmenni/modules/strategy/src/main/java/org/talvmenni/strategy/Strategy.java
+/Users/eydunnielsen/code/github.com/talvmenni/talvmenni/modules/strategy/src/main/java/org/talvmenni/strategy/distributed/DistributedStrategy.java
+/Users/eydunnielsen/code/github.com/talvmenni/talvmenni/modules/strategy/src/main/java/org/talvmenni/strategy/distributed/package-info.java
+/Users/eydunnielsen/code/github.com/talvmenni/talvmenni/modules/strategy/src/main/java/org/talvmenni/strategy/package-info.java
