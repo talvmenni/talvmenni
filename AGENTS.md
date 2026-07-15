@@ -80,4 +80,9 @@ When the user requests a durable behavior change, record it here or in the relev
 
 ## Child DOX Index
 
-This project is not yet indexed. Before continuing you must scan the project, build the DOX tree and replace this message with the actual index. Go deep and scan files recursively to properly evaluate complexity and create nested DOX files where needed.
+- `lib/`: Library files used by the Talvmenni chess engine.
+- `src/`: Source code for the Talvmenni chess engine, organized into subdirectories for different components.
+- `src-bootclasspath/`: Bootclasspath source files used by the Talvmenni chess engine.
+- `src-deprecated/`: Deprecated source code files used by the Talvmenni chess engine.
+- `src-misc/`: Miscellaneous source files used by the Talvmenni chess engine.
+- `src-unittest/`: Unit test files used to verify the functionality of the Talvmenni chess engine.
